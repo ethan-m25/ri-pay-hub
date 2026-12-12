@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 1220,
-    "active": 333,
+    "count": 1221,
+    "active": 334,
     "new_today": 1,
     "links_newly_archived": 0,
-    "updated": "2026-12-11T06:35:03Z",
+    "updated": "2026-12-12T06:20:19Z",
     "state": "Rhode Island",
     "law": "⚖️ RI S0270 (2023)",
     "currency": "USD",
@@ -37418,6 +37418,33 @@
       "scraped": "2026-12-11",
       "last_seen": "2026-12-11",
       "location_display": "Statewide (RI)",
+      "location_city": ""
+    },
+    {
+      "role": "Client Services Representative",
+      "company": "Magnals",
+      "min": 50000,
+      "max": 60000,
+      "location": "Remote (RI)",
+      "source_url": "https://jobs.lever.co/magnals/817140a8-5096-42c6-a67e-11f8c305a285",
+      "posted": "2026-12-11",
+      "source_platform": "lever",
+      "currency": "USD",
+      "region": "RI",
+      "_width": 10000,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Other",
+      "work_mode": "remote",
+      "salary_type": "annual",
+      "id": "client-services-repr-magnals-56419778",
+      "status": "active",
+      "date_added": "2026-12-12",
+      "scraped": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "Remote (RI)",
       "location_city": ""
     }
   ]
