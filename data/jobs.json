@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 1254,
+    "count": 1255,
     "active": 331,
     "new_today": 1,
-    "links_newly_archived": 0,
-    "updated": "2026-12-31T06:51:39Z",
+    "links_newly_archived": 1,
+    "updated": "2027-01-01T06:36:59Z",
     "state": "Rhode Island",
     "law": "⚖️ RI S0270 (2023)",
     "currency": "USD",
@@ -20227,7 +20227,7 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "remote-psychiatric-n-talkiatry-47420568",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-07-01",
       "scraped": "2026-07-01",
       "last_seen": "2026-12-27",
@@ -20238,7 +20238,8 @@
       "category_confidence": "high",
       "category_provisional": false,
       "category_title": "Healthcare & Social Services",
-      "classifier_version": "gemma4:12b|codex-v1.0|p4"
+      "classifier_version": "gemma4:12b|codex-v1.0|p4",
+      "archived_date": "2027-01-01"
     },
     {
       "role": "Remote Psychiatrist (MD/DO) - Rhode Island",
@@ -38315,6 +38316,33 @@
       "date_added": "2026-12-31",
       "scraped": "2026-12-31",
       "last_seen": "2026-12-31",
+      "location_display": "Statewide (RI)",
+      "location_city": ""
+    },
+    {
+      "role": "Remote Therapist - Rhode Island",
+      "company": "Talkiatry",
+      "min": 70000,
+      "max": 90000,
+      "location": "Rhode Island, RI",
+      "source_url": "https://jobs.ashbyhq.com/talkiatry/6031409e-ee91-43be-b6b2-a786730ecfe7",
+      "posted": "2027-01-01",
+      "source_platform": "ashby",
+      "currency": "USD",
+      "region": "RI",
+      "_width": 20000,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Other",
+      "work_mode": "remote",
+      "salary_type": "annual",
+      "id": "remote-therapist---r-talkiatry-85419594",
+      "status": "active",
+      "date_added": "2027-01-01",
+      "scraped": "2027-01-01",
+      "last_seen": "2027-01-01",
       "location_display": "Statewide (RI)",
       "location_city": ""
     }
